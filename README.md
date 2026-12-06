@@ -1,3 +1,6 @@
+<img width="1882" height="903" alt="Screenshot 2026-12-06 163846" src="https://github.com/user-attachments/assets/755bc121-3c6a-4cd5-9bd5-7b8b212e162c" />
+
+
 # CivicLens
 
 **See it. Report it. Track it. Fix it.**
