@@ -1,0 +1,11 @@
+{
+  "name": "civiclens",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "python backend/manage.py runserver 127.0.0.1:8000",
+    "build": "npm --prefix frontend run build",
+    "test": "python backend/manage.py test"
+  }
+}
