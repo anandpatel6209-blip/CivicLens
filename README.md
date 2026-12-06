@@ -1,4 +1,7 @@
 <img width="1882" height="903" alt="Screenshot 2026-12-06 163846" src="https://github.com/user-attachments/assets/755bc121-3c6a-4cd5-9bd5-7b8b212e162c" />
+<img width="1877" height="817" alt="image" src="https://github.com/user-attachments/assets/8253efd4-f477-4eeb-a4eb-6508e52a958e" />
+<img width="1880" height="811" alt="image" src="https://github.com/user-attachments/assets/d785820e-deaa-48e3-8d92-37c9f54804c9" />
+<img width="1901" height="896" alt="image" src="https://github.com/user-attachments/assets/e0bc5400-9fca-4793-9065-9348f933a2f7" />
 
 
 # CivicLens
